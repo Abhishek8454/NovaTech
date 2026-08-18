@@ -4,7 +4,7 @@
 
 console.log("NovaTech website loaded successfully!");
 
-/*
+
 // Get Started button
 
 const navButton = document.querySelector(".nav-btn");
